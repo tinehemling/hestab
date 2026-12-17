@@ -1,12 +1,12 @@
 import { assetUrl } from '../utils/assetUrl.js';
 
-export default function SocialIcons({ items }) {
+export default function SocialIcons({ items, label }) {
   if (!items || items.length === 0) {
     return null;
   }
 
   return (
-    <ul className="social-icons" aria-label="Kontaktuppgifter och sociala medier">
+    <ul className="social-icons" aria-label={label}>
       {items.map((item) => (
         <li key={item.label}>
           <a

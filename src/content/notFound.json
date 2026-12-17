@@ -2,9 +2,15 @@
     "title": "Sidan kunde inte hittas",
     "subtitle": "Kontrollera webbadressen eller välj en sida i menyn.",
     "hero": null,
-    "paragraphs": [
-        "Det kan vara en felad länk, en glömd sida eller en address som inte stöds.",
-        "Använd menyn för att hitta rätt sida."
+    "blocks": [
+        {
+            "type": "paragraph",
+            "text": "Det kan vara en felad länk, en glömd sida eller en address som inte stöds."
+        },
+        {
+            "type": "paragraph",
+            "text": "Använd menyn för att hitta rätt sida."
+        }
     ],
     "cta": {
         "text": "Till startsidan",

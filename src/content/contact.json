@@ -6,9 +6,18 @@
         "altText": "En hand vilar mot hästens huvud",
         "caption": "Foto: Unsplash"
     },
-    "paragraphs": [
-        "Du når oss via telefon eller e-post. Kontaktuppgifterna finns i sidfoten.",
-        "Berätta om din häst, dess nuvarande tillvaro och dina mål med behandlingen.",
-        "Lymfmassage är inte en ersättning för veterinärvård."
+    "blocks": [
+        {
+            "type": "paragraph",
+            "text": "Du når oss via telefon eller e-post. Kontaktuppgifterna finns i sidfoten."
+        },
+        {
+            "type": "paragraph",
+            "text": "Berätta om din häst, dess nuvarande tillvaro och dina mål med behandlingen."
+        },
+        {
+            "type": "paragraph",
+            "text": "Lymfmassage är inte en ersättning för veterinärvård."
+        }
     ]
 }

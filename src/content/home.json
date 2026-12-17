@@ -6,9 +6,15 @@
         "altText": "Hästar betar i en hage i morgonljus",
         "caption": "Foto: Daniel Krueger / Unsplash"
     },
-    "paragraphs": [
-        "Lymfmassage är en mjuk och ofarlig behandlingsform med lätta, mjuka strykningar.",
-        "Behandling inleds alltid med att öppna de fyra lymfmnoderna."
+    "blocks": [
+        {
+            "type": "paragraph",
+            "text": "Lymfmassage är en mjuk och ofarlig behandlingsform med lätta, mjuka strykningar."
+        },
+        {
+            "type": "paragraph",
+            "text": "Behandling inleds alltid med att öppna de fyra lymfmnoderna."
+        }
     ],
     "cta": {
         "text": "Boka tid",

@@ -6,40 +6,49 @@
         "altText": "Två hästar betar i en grön hage",
         "caption": "Foto: Siarhei Plashchynski / Unsplash"
     },
-"sections": [
+    "blocks": [
     {
+        "type": "section",
         "heading": "Utrustning och tryck",
         "text": "Felaktigt anpassad utrustning som sadel, gjord, sele, träns, huvudlag eller svanskappa kan skapa tryck och begränsa lymfflödet."
     },
     {
+        "type": "section",
         "heading": "Benskydd och benlindor",
         "text": "Om de sitter för hårt eller används under längre perioder kan de hämma cirkulationen i benen."
     },
     {
+        "type": "section",
         "heading": "Slag och andra skador",
         "text": "Slag, bett eller sparkar kan orsaka lokala svullnader och påverka lymfsystemets funktion i det området."
     },
     {
+        "type": "section",
         "heading": "Stress",
         "text": "Långvarig stress påverkar kroppens alla system, inklusive lymfsystemet, och kan bidra till stagnation."
     },
     {
+        "type": "section",
         "heading": "Hormonella förändringar",
         "text": "Exempelvis under brunst eller andra hormonella svängningar kan lymfsystemet påverkas."
     },
     {
+        "type": "section",
         "heading": "Foderbyten",
         "text": "Snabba byten av foder kan störa tarmfloran, vilket i sin tur påverkar lymfsystemet negativt."
     },
     {
+        "type": "section",
         "heading": "Fodrets innehåll",
         "text": "Foder med högt innehåll av spannmål, socker, stärkelse eller ett överskott av protein kan belasta tarmen och därmed även lymfsystemet."
     },
     {
+        "type": "section",
         "heading": "Övervikt",
         "text": "Extra kroppsvikt kan försämra cirkulationen och göra det svårare för lymfvätskan att flöda fritt."
     },
     {
+        "type": "section",
         "heading": "Kyla",
         "text": "Låga temperaturer kan leda till att lymfsystemet arbetar långsammare, vilket ökar risken för vätskeansamlingar."
     }

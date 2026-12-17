@@ -6,12 +6,15 @@
         "altText": "En häst tittar ut genom stallboxens dörr",
         "caption": "Foto: Alexander Mass / Unsplash"
     },
-    "paragraphs": [
-"Vid tillstånd som akuta infektioner, feber, pågående blödningar, blodproppar, akuta skador som hovböld eller bristning,",
-"",
-"Vid nyligen påbörjat cortisonbehandling (dag 1-3)",
-"",
-"När hästen får smärtlindrande medel eller nyligen genomgått kiropraktik eller akupunktur.",
-"Har hästen behandlats av ET så går det bra dagen efter men inte samma dag."
+    "blocks": [
+        {
+            "type": "list",
+            "items": [
+                "Vid tillstånd som akuta infektioner, feber, pågående blödningar, blodproppar, akuta skador som hovböld eller bristning,",
+                "Vid nyligen påbörjat cortisonbehandling (dag 1-3)",
+                "När hästen får smärtlindrande medel eller nyligen genomgått kiropraktik eller akupunktur.",
+                "Har hästen behandlats av ET så går det bra dagen efter men inte samma dag."
+            ]
+        }
     ]
 }

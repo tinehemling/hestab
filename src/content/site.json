@@ -1,6 +1,10 @@
 {
     "siteName": "HESTAB",
     "tagline": "Hästlymfmassage",
+    "metadata": {
+        "title": "Hästlymfmassage | HESTAB",
+        "description": "Hästlymfmassage – en mjuk och skonsam behandling som stödjer hästens återhämtning och välmående."
+    },
     "logoUrl": "/images/hestab-logo.webp",
     "logoAlt": "HESTAB logotyp",
     "skipLinkText": "Hoppa till huvudinnehållet",
@@ -37,11 +41,12 @@
     "footer": {
         "heading": "Lymfmassage för hästar",
         "description": "En mjuk och skonsam behandlingsform som stödjer hästens återhämtning och välmående.",
+        "contactLinksLabel": "Kontaktuppgifter och sociala medier",
         "contact": {
             "email": "susan@hestab.se",
             "phone": "0730265906"
         },
-                "contactLinks": [
+        "contactLinks": [
             {
                 "label": "E-post",
                 "ariaLabel": "Skicka e-post till oss",

@@ -11,7 +11,7 @@ export default function Footer() {
           <h2 id="footer-heading" className="footer-heading">{footer.heading}</h2>
           <p className="footer-description">{footer.description}</p>
         </div>
-        <SocialIcons items={footer.contactLinks} />
+        <SocialIcons items={footer.contactLinks} label={footer.contactLinksLabel} />
 
         <p className="footer-copyright">{footer.copyrightText}</p>
       </div>
