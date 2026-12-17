@@ -45,6 +45,9 @@ describe('Editorial content', () => {
       expectText(page.seo.title, `${pageName}.seo.title`);
       expectText(page.seo.description, `${pageName}.seo.description`);
       expect(Array.isArray(page.blocks), `${pageName}.blocks must be an array`).toBe(true);
+      if (page.bodyStyle !== undefined) {
+        expect(page.bodyStyle, `${pageName}.bodyStyle`).toBe('letter');
+      }
       if (pageName === 'contact') {
         expect(page.blocks).toHaveLength(0);
       } else {

@@ -1,9 +1,10 @@
 {
-    "title": "Min väg till HESTAB",
+    "title": "Min berättelse",
     "seo": {
         "title": "Om HESTAB och lymfmassage för hästar | HESTAB",
         "description": "Läs om bakgrunden till HESTAB och hur en personlig erfarenhet väckte intresset för lymfmassage för hästar."
     },
+    "bodyStyle": "letter",
     "subtitle": "Läs om varför jag började arbeta med lymfmassage.",
     "hero": {
         "url": "/images/about-horse.jpg",
@@ -13,95 +14,23 @@
     "blocks": [
         {
             "type": "paragraph",
-            "text": "2025 var mitt sto 15 år och var rund liksom hon varit hela tiden. Många kallade henne fet."
+            "text": "2025 var mitt sto 15 år och rund, precis som hon alltid hade varit. Många kallade henne fet. Hösten 2024 råkade vi ut för långdragen diarré som kom och gick. Vi kunde inte se någon röd tråd i hennes besvär. Det hjälpte inte med örter eller probiotika. Vi bytte ut hela höpartiet, trots att det varken luktade eller dammade och det inte fanns några andra tecken på att höet var problemet. Då vände det och magen blev bra, så vi började se över tarmfloran."
         },
         {
             "type": "paragraph",
-            "text": "Hösten 2024 råkade vi ut för långdragen diarré som kom och gick."
+            "text": "Under höst och vår svällde hon upp i hela kroppen, så vi kontaktade veterinär. Kanske EMS? Innan veterinären kom ut hann hon bli halt. Veterinärens diagnos var fång. Prover visade på EMS (skönt så klart att det inte var PPID). Jag googlade som en tok: Hur hjälper jag min häst med EMS/fång?"
         },
         {
             "type": "paragraph",
-            "text": "Vi kunde inte se någon röd tråd i hennes besvär."
+            "text": "Mjuk bädd och boxvila hade vi redan, men vi ville inte stanna där. Jag snubblade över information om vikten av jod och mineraler och kom i kontakt med Key Mineralmix (www.keymineralmix.se). Jag beställde direkt. Men jag var ändå inte klar. Vad gör jag nu?"
         },
         {
             "type": "paragraph",
-            "text": "Det hjälpte inte med örter, inte heller probiotika."
+            "text": "Då kom jag över information om lymfmassage. Skulle det kunna vara något för oss? Sagt och gjort! Jag gick en kurs, öppnade stationer för glatta livet och masserade så ofta jag bara kunde. Efter bara ett par dagar började fettnacken mjukna, och jag såg det även i resten av kroppen. Jösses så effektivt! Senare sattes även Invokana in ihop med superlågt sockerhö."
         },
         {
             "type": "paragraph",
-            "text": "Vi bytte ut hela partiet med hö trots att det varken luktade, dammade eller hade andra indikationer på att det var höet det var fel på"
-        },
-        {
-            "type": "paragraph",
-            "text": "Då vände det och magen blev bra."
-        },
-        {
-            "type": "paragraph",
-            "text": "Så vi började se över tarmfloran."
-        },
-        {
-            "type": "paragraph",
-            "text": "Under höst och vår svällde hon upp i hela kroppen och vi kontaktade veterinär. Kanske EMS?"
-        },
-        {
-            "type": "paragraph",
-            "text": "Innan veterinären kom ut hann hon bli halt."
-        },
-        {
-            "type": "paragraph",
-            "text": "Veterinärens diagnos var fång. Prover visade på EMS (skönt så klart att det inte var PPID)."
-        },
-        {
-            "type": "paragraph",
-            "text": "Jag googlade som en tok. Hur hjälper jag min häst med EMS/fång?"
-        },
-        {
-            "type": "paragraph",
-            "text": "Mjuk bädd och boxvila hade vi redan, men vi ville inte stanna där."
-        },
-        {
-            "type": "paragraph",
-            "text": "Jag snubblade in på information kring vikten av jod, mineraler osv och kom i kontakt med Key Mineralmix"
-        },
-        {
-            "type": "paragraph",
-            "text": "(www.keymineralmix.se) - Jag beställde direkt."
-        },
-        {
-            "type": "paragraph",
-            "text": "Jag var ändå inte klar, vad gör jag nu?"
-        },
-        {
-            "type": "paragraph",
-            "text": "Nu kom jag över informationen om lymfmassage. Ssulle det kunna vara något för oss?"
-        },
-        {
-            "type": "paragraph",
-            "text": "Sagt och gjort! Jag gick kurs och öppnade stationer för glatta livet och masserade så ofta jag bara kunde."
-        },
-        {
-            "type": "paragraph",
-            "text": "Efter bara ett par dagar började fettnacken mjukna. Och såg jag det i resten av kroppen."
-        },
-        {
-            "type": "paragraph",
-            "text": "Jösses så effektivt!"
-        },
-        {
-            "type": "paragraph",
-            "text": "Senare sattes även Invokana in ihop med superlågt sockerhö."
-        },
-        {
-            "type": "paragraph",
-            "text": "Det väntades en lång rehabtid. Och jag insåg att det finns fler hästar som behöver samma behandling."
-        },
-        {
-            "type": "paragraph",
-            "text": "Så medan min häst blir bättre kan jag ju bidra till att fler blir det."
-        },
-        {
-            "type": "paragraph",
-            "text": "Då visste jag att jag skulle starta HESTAB. Jag behövde bara ta reda på hur."
+            "text": "Det väntades en lång rehabtid. Jag insåg att det finns fler hästar som behöver samma behandling. Så medan min häst blir bättre kan jag bidra till att fler blir det. Då visste jag att jag skulle starta HESTAB. Jag behövde bara ta reda på hur."
         }
     ]
 }

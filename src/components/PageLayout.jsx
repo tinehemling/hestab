@@ -47,7 +47,10 @@ export default function PageLayout({ content, children }) {
       <PageHero hero={content.hero} />
       <h1 id="page-heading" className="page-heading">{content.title}</h1>
       {content.subtitle && <p className="page-subtitle">{content.subtitle}</p>}
-      <ContentBlocks blocks={content.blocks} />
+      <ContentBlocks
+        blocks={content.blocks}
+        className={content.bodyStyle === 'letter' ? 'letter-content' : undefined}
+      />
       {children}
       {content.cta && (
         <Link className="cta" to={content.cta.url}>{content.cta.text}</Link>

@@ -1,10 +1,10 @@
-export default function ContentBlocks({ blocks }) {
+export default function ContentBlocks({ blocks, className }) {
   if (!blocks || blocks.length === 0) {
     return null;
   }
 
   return (
-    <div>
+    <div className={className}>
       {blocks.map((block, index) => {
         if (block.type === 'paragraph') {
           return (

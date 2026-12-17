@@ -17,7 +17,7 @@ describe('Header', () => {
 
     expect(screen.getByRole('navigation')).toHaveClass('is-open');
 
-    fireEvent.click(screen.getByRole('link', { name: 'Om HESTAB' }));
+    fireEvent.click(screen.getByRole('link', { name: 'Om' }));
 
     expect(screen.getByRole('navigation')).toHaveClass('is-closed');
   });
