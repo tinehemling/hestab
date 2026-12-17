@@ -6,7 +6,7 @@ import ContentBlocks from './ContentBlocks.jsx';
 import site from '../content/site.json';
 import { getAbsoluteAssetUrl, getCanonicalUrl } from '../utils/seo.js';
 
-export default function PageLayout({ content }) {
+export default function PageLayout({ content, children }) {
   const { pathname } = useLocation();
 
   useEffect(() => {
@@ -48,6 +48,7 @@ export default function PageLayout({ content }) {
       <h1 id="page-heading" className="page-heading">{content.title}</h1>
       {content.subtitle && <p className="page-subtitle">{content.subtitle}</p>}
       <ContentBlocks blocks={content.blocks} />
+      {children}
       {content.cta && (
         <Link className="cta" to={content.cta.url}>{content.cta.text}</Link>
       )}

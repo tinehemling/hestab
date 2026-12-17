@@ -1,27 +1,14 @@
 {
-    "title": "Kontakta HESTAB",
+    "title": "Kontakt",
     "seo": {
         "title": "Kontakta HESTAB – lymfmassage för hästar",
         "description": "Kontakta HESTAB för frågor eller tidsbokning kring lymfmassage för hästar. Lymfmassage ersätter inte veterinärvård."
     },
-    "subtitle": "Boka tid eller ställ en fråga.",
+    "subtitle": "Välj vilken metod som passar dig bäst för att skapa kontakt. Jag ser fram emot att höra från dig.",
     "hero": {
         "url": "/images/contact-horse.jpg",
         "altText": "En hand vilar mot hästens huvud",
         "caption": "Foto: Unsplash"
     },
-    "blocks": [
-        {
-            "type": "paragraph",
-            "text": "Du når oss via telefon eller e-post. Kontaktuppgifterna finns i sidfoten."
-        },
-        {
-            "type": "paragraph",
-            "text": "Berätta om din häst, dess nuvarande tillvaro och dina mål med behandlingen."
-        },
-        {
-            "type": "paragraph",
-            "text": "Lymfmassage är inte en ersättning för veterinärvård."
-        }
-    ]
+    "blocks": []
 }

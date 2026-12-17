@@ -4,7 +4,7 @@ export default function ContentBlocks({ blocks }) {
   }
 
   return (
-    <div className="page-content">
+    <div>
       {blocks.map((block, index) => {
         if (block.type === 'paragraph') {
           return (

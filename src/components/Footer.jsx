@@ -7,7 +7,7 @@ export default function Footer() {
   return (
     <footer className="site-footer" aria-labelledby="footer-heading">
       <div className="footer-inner">
-        <div className="footer-copy">
+        <div>
           <h2 id="footer-heading" className="footer-heading">{footer.heading}</h2>
           <p className="footer-description">{footer.description}</p>
         </div>

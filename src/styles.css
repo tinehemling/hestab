@@ -251,6 +251,75 @@ main {
   margin: 0;
 }
 
+.contact-links {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 0.8rem;
+  max-width: 68ch;
+  margin: 2rem 0 0;
+  padding: 0;
+  list-style: none;
+}
+
+.contact-option {
+  display: grid;
+  grid-template-columns: 2.25rem minmax(0, 1fr) auto;
+  align-items: center;
+  gap: 0.75rem;
+  min-height: 5.5rem;
+  padding: 1rem;
+  color: var(--forest);
+  background: #ffffff;
+  border: 1px solid rgb(31 41 51 / 10%);
+  border-left: 4px solid #e3c66e;
+  border-radius: 0.75rem;
+  text-decoration: none;
+  transition: background-color 160ms ease, border-color 160ms ease, transform 160ms ease;
+}
+
+.contact-option:hover {
+  background: #f7f8f4;
+  border-color: var(--forest-light);
+  transform: translateY(-2px);
+}
+
+.contact-option:focus-visible {
+  outline: 3px solid var(--forest-light);
+  outline-offset: 3px;
+}
+
+.contact-option-icon {
+  width: 2.25rem;
+  height: 2.25rem;
+  padding: 0.45rem;
+  background: var(--forest);
+  border-radius: 50%;
+}
+
+.contact-option-copy {
+  display: grid;
+  gap: 0.15rem;
+}
+
+.contact-option-label {
+  font-weight: 700;
+}
+
+.contact-option-action {
+  color: var(--muted);
+  font-size: 0.875rem;
+}
+
+.contact-option-arrow {
+  color: var(--forest-light);
+  font-size: 1.25rem;
+  transition: transform 160ms ease;
+}
+
+.contact-option:hover .contact-option-arrow {
+  transform: translateX(3px);
+}
+
 .cta {
   display: inline-block;
   margin-top: 1.25rem;
@@ -437,6 +506,10 @@ main {
 
   .page-hero-image {
     height: clamp(200px, 62vw, 300px);
+  }
+
+  .contact-links {
+    grid-template-columns: 1fr;
   }
 
   .page-heading {

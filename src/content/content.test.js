@@ -45,7 +45,11 @@ describe('Editorial content', () => {
       expectText(page.seo.title, `${pageName}.seo.title`);
       expectText(page.seo.description, `${pageName}.seo.description`);
       expect(Array.isArray(page.blocks), `${pageName}.blocks must be an array`).toBe(true);
-      expect(page.blocks.length, `${pageName}.blocks must not be empty`).toBeGreaterThan(0);
+      if (pageName === 'contact') {
+        expect(page.blocks).toHaveLength(0);
+      } else {
+        expect(page.blocks.length, `${pageName}.blocks must not be empty`).toBeGreaterThan(0);
+      }
       expect(page).toHaveProperty('hero');
       expect(Boolean(page.seo.noindex), `${pageName} noindex setting`).toBe(pageName === 'notFound');
 
@@ -97,6 +101,7 @@ describe('Editorial content', () => {
 
     for (const [index, link] of site.footer.contactLinks.entries()) {
       expectText(link.label, `site.footer.contactLinks[${index}].label`);
+      expectText(link.actionLabel, `site.footer.contactLinks[${index}].actionLabel`);
       expectText(link.ariaLabel, `site.footer.contactLinks[${index}].ariaLabel`);
       expectText(link.href, `site.footer.contactLinks[${index}].href`);
       expectPublicAsset(link.iconUrl, `site.footer.contactLinks[${index}].iconUrl`);

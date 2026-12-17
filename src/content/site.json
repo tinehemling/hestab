@@ -46,25 +46,29 @@
         "contactLinks": [
             {
                 "label": "E-post",
-                "ariaLabel": "Skicka e-post till oss",
+                "actionLabel": "Skriv ett e-postmeddelande",
+                "ariaLabel": "Skicka e-post till Susan på Hestab",
                 "href": "mailto:susan@hestab.se",
                 "iconUrl": "/icons/mail.svg"
             },
             {
                 "label": "Telefon",
-                "ariaLabel": "Ring eller sms'a",
+                "actionLabel": "Ring eller skicka sms",
+                "ariaLabel": "Ring eller skicka sms till Susan på Hestab",
                 "href": "tel:0730265906",
                 "iconUrl": "/icons/phone.svg"
             },
             {
                 "label": "Instagram",
-                "ariaLabel": "Besök oss på Instagram",
+                "actionLabel": "Besök Instagram",
+                "ariaLabel": "Besök Hestab på Instagram",
                 "href": "https://www.instagram.com/hastlymfmassorhestab",
                 "iconUrl": "/icons/instagram.svg"
             },
             {
                 "label": "Facebook",
-                "ariaLabel": "Besök oss på Facebook",
+                "actionLabel": "Besök Facebook",
+                "ariaLabel": "Besök Hestab på Facebook",
                 "href": "https://www.facebook.com/hastlymfmassorhestab",
                 "iconUrl": "/icons/facebook.svg"
             }
