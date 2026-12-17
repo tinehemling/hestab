@@ -1,27 +1,13 @@
 {
-    "title": "Lymfmassage för hästar",
+    "title": "Lymfmassage för hästar i Mälardalen",
     "seo": {
-        "title": "Lymfmassage för hästar | HESTAB",
-        "description": "Hästlymfmassage – en mjuk och skonsam behandling som stödjer hästens återhämtning och välmående."
+        "title": "Lymfmassage för hästar i Mälardalen | HESTAB",
+        "description": "Lymfmassage för hästar i Mälardalen. Kontakta HESTAB för information om behandlingen."
     },
-    "subtitle": "En mjuk behandling som kan bidra till hästens välbefinnande.",
     "hero": {
         "url": "/images/home-pasture.jpg",
         "altText": "Hästar betar i en hage i morgonljus",
         "caption": "Foto: Daniel Krueger / Unsplash"
     },
-    "blocks": [
-        {
-            "type": "paragraph",
-            "text": "Lymfmassage är en mjuk behandlingsform med lätta, mjuka strykningar."
-        },
-        {
-            "type": "paragraph",
-            "text": "Behandlingen inleds alltid med att öppna de fyra lymfknutorna."
-        }
-    ],
-    "cta": {
-        "text": "Kontakta mig för att boka tid",
-        "url": "/contact"
-    }
+    "blocks": []
 }

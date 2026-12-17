@@ -48,7 +48,7 @@ describe('Editorial content', () => {
       if (page.bodyStyle !== undefined) {
         expect(page.bodyStyle, `${pageName}.bodyStyle`).toBe('letter');
       }
-      if (pageName === 'contact') {
+      if (pageName === 'contact' || pageName === 'home') {
         expect(page.blocks).toHaveLength(0);
       } else {
         expect(page.blocks.length, `${pageName}.blocks must not be empty`).toBeGreaterThan(0);
@@ -73,6 +73,16 @@ describe('Editorial content', () => {
           expect(block.items.length, `${pageName}.blocks[${index}].items must not be empty`).toBeGreaterThan(0);
           block.items.forEach((item, itemIndex) => {
             expectText(item, `${pageName}.blocks[${index}].items[${itemIndex}]`);
+          });
+        } else if (block.type === 'links') {
+          expectText(block.heading, `${pageName}.blocks[${index}].heading`);
+          expect(Array.isArray(block.items), `${pageName}.blocks[${index}].items must be an array`).toBe(true);
+          expect(block.items.length, `${pageName}.blocks[${index}].items must not be empty`).toBeGreaterThan(0);
+          block.items.forEach((item, itemIndex) => {
+            expectText(item.label, `${pageName}.blocks[${index}].items[${itemIndex}].label`);
+            expectText(item.url, `${pageName}.blocks[${index}].items[${itemIndex}].url`);
+            expect(item.url.startsWith('/'), `${pageName}.blocks[${index}].items[${itemIndex}].url must be internal`)
+              .toBe(true);
           });
         } else {
           throw new Error(`${pageName}.blocks[${index}] has unsupported type "${block.type}"`);

@@ -1,3 +1,5 @@
+import { Link } from 'react-router-dom';
+
 export default function ContentBlocks({ blocks, className }) {
   if (!blocks || blocks.length === 0) {
     return null;
@@ -30,6 +32,23 @@ export default function ContentBlocks({ blocks, className }) {
                 <li key={itemIndex}>{item}</li>
               ))}
             </ul>
+          );
+        }
+
+        if (block.type === 'links') {
+          const headingId = `related-links-heading-${index}`;
+
+          return (
+            <nav className="related-links" aria-labelledby={headingId} key={index}>
+              <h2 className="section-heading" id={headingId}>{block.heading}</h2>
+              <ul className="related-links-list">
+                {block.items.map((item) => (
+                  <li key={item.url}>
+                    <Link className="related-link" to={item.url}>{item.label}</Link>
+                  </li>
+                ))}
+              </ul>
+            </nav>
           );
         }
 

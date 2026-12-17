@@ -13,6 +13,11 @@
     "blocks": [
         {
             "type": "section",
+            "heading": "Behandlingens upplägg",
+            "text": "Behandlingen inleds med att öppna de fyra lymfknutorna."
+        },
+        {
+            "type": "section",
             "heading": "Lymfsystemets uppgift",
             "text": "Lymfsystemet är kroppens ”reningsverk” som transporterar bort slagg, vätska och gifter."
         },

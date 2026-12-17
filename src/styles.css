@@ -267,6 +267,45 @@ main {
   content: "";
 }
 
+.related-links {
+  max-width: 100%;
+  margin: 2rem 0 1.25rem;
+}
+
+.related-links-list {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 12rem), 1fr));
+  gap: 0.75rem;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.related-link {
+  display: flex;
+  align-items: center;
+  min-height: 4rem;
+  padding: 0.9rem 1rem;
+  color: var(--forest);
+  background: #fbfcf9;
+  border: 1px solid rgb(31 41 51 / 8%);
+  border-radius: 0.6rem;
+  font-weight: 650;
+  text-decoration: none;
+  transition: background-color 160ms ease, border-color 160ms ease, transform 160ms ease;
+}
+
+.related-link:hover {
+  background: #f7f8f4;
+  border-color: var(--forest-light);
+  transform: translateY(-2px);
+}
+
+.related-link:focus-visible {
+  outline: 3px solid var(--forest-light);
+  outline-offset: 3px;
+}
+
 .page-section {
   margin: 1.5rem 0;
   padding-left: 1rem;
