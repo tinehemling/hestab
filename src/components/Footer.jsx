@@ -13,7 +13,9 @@ export default function Footer() {
         </div>
         <SocialIcons items={footer.contactLinks} label={footer.contactLinksLabel} />
 
-        <p className="footer-copyright">{footer.copyrightText}</p>
+        <p className="footer-copyright">
+          {footer.copyrightText.replace('{year}', String(new Date().getFullYear()))}
+        </p>
       </div>
     </footer>
   );

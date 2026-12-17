@@ -13,15 +13,15 @@
     "blocks": [
         {
             "type": "paragraph",
-            "text": "Lymfmassage är en mjuk och ofarlig behandlingsform med lätta, mjuka strykningar."
+            "text": "Lymfmassage är en mjuk behandlingsform med lätta, mjuka strykningar."
         },
         {
             "type": "paragraph",
-            "text": "Behandling inleds alltid med att öppna de fyra lymfmnoderna."
+            "text": "Behandlingen inleds alltid med att öppna de fyra lymfknutorna."
         }
     ],
     "cta": {
-        "text": "Boka tid",
+        "text": "Kontakta mig för att boka tid",
         "url": "/contact"
     }
 }

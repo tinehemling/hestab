@@ -73,6 +73,6 @@
                 "iconUrl": "/icons/facebook.svg"
             }
         ],
-        "copyrightText": "© 2025 HESTAB"
+        "copyrightText": "© {year} HESTAB"
     }
 }

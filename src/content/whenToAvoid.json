@@ -14,15 +14,15 @@
         {
             "type": "list",
             "items": [
-                "Vid tillstånd som akuta infektioner, feber, pågående blödningar, blodproppar, akuta skador som hovböld eller bristning,",
-                "Vid nyligen påbörjat cortisonbehandling (dag 1-3)",
+                "Vid akuta infektioner, feber, pågående blödningar, blodproppar eller akuta skador, till exempel hovböld eller bristning.",
+                "Vid nyligen påbörjad kortisonbehandling (dag 1–3).",
                 "När hästen får smärtlindrande medel eller nyligen genomgått kiropraktik eller akupunktur.",
-                "Har hästen behandlats av ET så går det bra dagen efter men inte samma dag."
+                "Om hästen har behandlats av ET går det bra dagen efter, men inte samma dag."
             ]
         }
     ],
     "cta": {
-        "text": "Kontakta mig får rådgivning",
+        "text": "Kontakta mig för att råga om lymfmassage",
         "url": "/contact"
     }
 }
