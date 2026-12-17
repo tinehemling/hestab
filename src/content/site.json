@@ -1,10 +1,7 @@
 {
     "siteName": "HESTAB",
     "tagline": "Hästlymfmassage",
-    "metadata": {
-        "title": "Hästlymfmassage | HESTAB",
-        "description": "Hästlymfmassage – en mjuk och skonsam behandling som stödjer hästens återhämtning och välmående."
-    },
+    "siteUrl": "https://tinehemling.github.io/hestab/",
     "logoUrl": "/images/hestab-logo.webp",
     "logoAlt": "HESTAB logotyp",
     "skipLinkText": "Hoppa till huvudinnehållet",

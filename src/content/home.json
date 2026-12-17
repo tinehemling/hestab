@@ -1,5 +1,9 @@
 {
     "title": "Lymfmassage för hästar",
+    "seo": {
+        "title": "Lymfmassage för hästar | HESTAB",
+        "description": "Hästlymfmassage – en mjuk och skonsam behandling som stödjer hästens återhämtning och välmående."
+    },
     "subtitle": "En mjuk behandling som kan bidra till hästens välbefinnande.",
     "hero": {
         "url": "/images/home-pasture.jpg",

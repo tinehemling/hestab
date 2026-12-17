@@ -42,9 +42,12 @@ describe('Editorial content', () => {
   for (const [pageName, page] of Object.entries(pages)) {
     it(`${pageName} has valid page content`, () => {
       expectText(page.title, `${pageName}.title`);
+      expectText(page.seo.title, `${pageName}.seo.title`);
+      expectText(page.seo.description, `${pageName}.seo.description`);
       expect(Array.isArray(page.blocks), `${pageName}.blocks must be an array`).toBe(true);
       expect(page.blocks.length, `${pageName}.blocks must not be empty`).toBeGreaterThan(0);
       expect(page).toHaveProperty('hero');
+      expect(Boolean(page.seo.noindex), `${pageName} noindex setting`).toBe(pageName === 'notFound');
 
       if (page.hero) {
         expectPublicAsset(page.hero.url, `${pageName}.hero.url`);
@@ -77,8 +80,9 @@ describe('Editorial content', () => {
   }
 
   it('site metadata, logo, and contact links are complete', () => {
-    expectText(site.metadata.title, 'site.metadata.title');
-    expectText(site.metadata.description, 'site.metadata.description');
+    expectText(site.siteName, 'site.siteName');
+    expect(new URL(site.siteUrl).protocol).toBe('https:');
+    expect(site.siteUrl.endsWith('/')).toBe(true);
     expectPublicAsset(site.logoUrl, 'site.logoUrl');
     expectText(site.navLabel, 'site.navLabel');
     site.navItems.forEach((item, index) => {

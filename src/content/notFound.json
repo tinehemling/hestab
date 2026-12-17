@@ -1,5 +1,10 @@
 {
     "title": "Sidan kunde inte hittas",
+    "seo": {
+        "title": "Sidan kunde inte hittas | HESTAB",
+        "description": "Sidan kunde inte hittas. Kontrollera webbadressen eller gå till HESTABs startsida.",
+        "noindex": true
+    },
     "subtitle": "Kontrollera webbadressen eller välj en sida i menyn.",
     "hero": null,
     "blocks": [
