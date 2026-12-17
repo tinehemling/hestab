@@ -1,0 +1,20 @@
+import SocialIcons from './SocialIcons.jsx';
+import site from '../content/site.json';
+
+export default function Footer() {
+  const footer = site.footer;
+
+  return (
+    <footer className="site-footer" aria-labelledby="footer-heading">
+      <div className="footer-inner">
+        <div className="footer-copy">
+          <h2 id="footer-heading" className="footer-heading">{footer.heading}</h2>
+          <p className="footer-description">{footer.description}</p>
+        </div>
+        <SocialIcons items={footer.contactLinks} />
+
+        <p className="footer-copyright">{footer.copyrightText}</p>
+      </div>
+    </footer>
+  );
+}

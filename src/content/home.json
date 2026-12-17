@@ -1,0 +1,17 @@
+{
+    "title": "Lymfmassage för hästar",
+    "subtitle": "En mjuk behandling som kan bidra till hästens välbefinnande.",
+    "hero": {
+        "url": "/images/home-pasture.jpg",
+        "altText": "Hästar betar i en hage i morgonljus",
+        "caption": "Foto: Daniel Krueger / Unsplash"
+    },
+    "paragraphs": [
+        "Lymfmassage är en mjuk och ofarlig behandlingsform med lätta, mjuka strykningar.",
+        "Behandling inleds alltid med att öppna de fyra lymfmnoderna."
+    ],
+    "cta": {
+        "text": "Boka tid",
+        "url": "/contact"
+    }
+}

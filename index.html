@@ -1,0 +1,22 @@
+<!doctype html>
+<html lang="sv">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="description" content="Hästlymfmassage – en mjuk och skonsam behandling som stödjer hästens återhämtning och välmående." />
+    <title>Hästlymfmassage | Hestab</title>
+    <link rel="icon" type="image/webp" href="%BASE_URL%images/hestab-logo.webp" />
+    <script>
+      const redirect = new URLSearchParams(window.location.search).get('gh-pages-redirect');
+      if (redirect) {
+        const target = new URL(redirect, window.location.origin);
+        window.history.replaceState(null, '', `${target.pathname}${target.search}${target.hash}`);
+      }
+    </script>
+  </head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/src/main.jsx"></script>
+  </body>
+</html>
+```

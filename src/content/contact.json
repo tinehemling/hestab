@@ -1,0 +1,14 @@
+{
+    "title": "Kontakta HESTAB",
+    "subtitle": "Boka tid eller ställ en fråga.",
+    "hero": {
+        "url": "/images/contact-horse.jpg",
+        "altText": "En hand vilar mot hästens huvud",
+        "caption": "Foto: Unsplash"
+    },
+    "paragraphs": [
+        "Du når oss via telefon eller e-post. Kontaktuppgifterna finns i sidfoten.",
+        "Berätta om din häst, dess nuvarande tillvaro och dina mål med behandlingen.",
+        "Lymfmassage är inte en ersättning för veterinärvård."
+    ]
+}

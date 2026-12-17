@@ -1,0 +1,14 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <script>
+      const segments = window.location.pathname.split('/').filter(Boolean);
+      const basePath = segments[0] === 'hestab' ? '/hestab/' : '/';
+      const requestedPath = `${window.location.pathname}${window.location.search}${window.location.hash}`;
+      window.location.replace(`${basePath}?gh-pages-redirect=${encodeURIComponent(requestedPath)}`);
+    </script>
+    <title>Page not found</title>
+  </head>
+  <body></body>
+</html>

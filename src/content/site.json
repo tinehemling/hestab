@@ -1,0 +1,72 @@
+{
+    "siteName": "HESTAB",
+    "tagline": "Hästlymfmassage",
+    "logoUrl": "/images/hestab-logo.webp",
+    "logoAlt": "HESTAB logotyp",
+    "skipLinkText": "Hoppa till huvudinnehållet",
+    "navLabel": "Huvudmeny",
+    "openMenuLabel": "Öppna meny",
+    "closeMenuLabel": "Stäng meny",
+    "toggleMenuLabel": "Öppna eller stäng huvudmenyn",
+    "navItems": [
+        {
+            "label": "Om HESTAB",
+            "path": "/about"
+        },
+        {
+            "label": "Om lymfmassage",
+            "path": "/what"
+        },
+        {
+            "label": "När passar lymfmassage?",
+            "path": "/when-it-helps"
+        },
+        {
+            "label": "När bör man avstå?",
+            "path": "/when-to-avoid"
+        },
+        {
+            "label": "Vad påverkar lymfsystemet?",
+            "path": "/possible-causes"
+        },
+        {
+            "label": "Kontakt",
+            "path": "/contact"
+        }
+    ],
+    "footer": {
+        "heading": "Lymfmassage för hästar",
+        "description": "En mjuk och skonsam behandlingsform som stödjer hästens återhämtning och välmående.",
+        "contact": {
+            "email": "susan@hestab.se",
+            "phone": "0730265906"
+        },
+                "contactLinks": [
+            {
+                "label": "E-post",
+                "ariaLabel": "Skicka e-post till oss",
+                "href": "mailto:susan@hestab.se",
+                "iconUrl": "/icons/mail.svg"
+            },
+            {
+                "label": "Telefon",
+                "ariaLabel": "Ring eller sms'a",
+                "href": "tel:0730265906",
+                "iconUrl": "/icons/phone.svg"
+            },
+            {
+                "label": "Instagram",
+                "ariaLabel": "Besök oss på Instagram",
+                "href": "https://www.instagram.com/hastlymfmassorhestab",
+                "iconUrl": "/icons/instagram.svg"
+            },
+            {
+                "label": "Facebook",
+                "ariaLabel": "Besök oss på Facebook",
+                "href": "https://www.facebook.com/hastlymfmassorhestab",
+                "iconUrl": "/icons/facebook.svg"
+            }
+        ],
+        "copyrightText": "© 2025 HESTAB"
+    }
+}

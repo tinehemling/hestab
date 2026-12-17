@@ -1,0 +1,47 @@
+{
+    "title": "Vad är lymfmassage?",
+    "subtitle": "Läs om lymfsystemet och vad behandlingen kan innebära.",
+    "hero": {
+        "url": "/images/massage-grooming.jpg",
+        "altText": "En hand borstar hästens päls",
+        "caption": "Foto: Chris Bair / Unsplash"
+    },
+    "sections": [
+        {
+            "heading": "Lymfsystemets uppgift",
+            "text": "Lymfsystemet är kroppens ”reningsverk” som transporterar bort slagg, vätska och gifter."
+        },
+        {
+            "heading": "Vätska och svullnad",
+            "text": "Behandlingen hjälper till att få bort överskottsvätska och minskar därmed svullnader och galliga ben."
+        },
+        {
+            "heading": "Immunförsvaret",
+            "text": "Ett effektivt lymfsystem bidrar till ett starkare immunförsvar och en bättre allmän hälsa."
+        },
+        {
+            "heading": "Inflammation",
+            "text": "Lymfmassage kan hjälpa kroppen att hantera och minska inflammationer."
+        },
+        {
+            "heading": "Fettdepåer",
+            "text": "Behandlingen kan vara effektiv mot ansamlingar av fett, som till exempel fettnacken."
+        },
+        {
+            "heading": "Återhämtning och ärr",
+            "text": "Det påskyndar återhämtningen efter ansträngning och kan hjälpa vid läkning av gamla ärr."
+        },
+        {
+            "heading": "Lugn och välmående",
+            "text": "Hästar som får lymfmassage kan bli lugnare, mer avslappnade och få mer energi."
+        },
+        {
+            "heading": "Stelhet och trötthet",
+            "text": "Behandlingen kan göra hästar mindre stela, mer rörliga och minska trötthet."
+        },
+        {
+            "heading": "Hudens rörlighet",
+            "text": "Lymfmassage kan hjälpa till att lossa fastklibbad hud (”tajt kostym”)."
+        }
+    ]
+}
