@@ -11,12 +11,12 @@
     "toggleMenuLabel": "Öppna eller stäng huvudmenyn",
     "navItems": [
         {
-            "label": "Om HESTAB",
-            "path": "/about"
-        },
-        {
             "label": "Om lymfmassage",
             "path": "/what"
+        },
+        {
+            "label": "Vad påverkar lymfsystemet?",
+            "path": "/possible-causes"
         },
         {
             "label": "När passar lymfmassage?",
@@ -27,8 +27,8 @@
             "path": "/when-to-avoid"
         },
         {
-            "label": "Vad påverkar lymfsystemet?",
-            "path": "/possible-causes"
+            "label": "Om HESTAB",
+            "path": "/about"
         },
         {
             "label": "Kontakt",

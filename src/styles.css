@@ -206,13 +206,32 @@ main {
 }
 
 .content-list {
+  display: grid;
+  gap: 0.7rem;
   max-width: 68ch;
-  margin: 1rem 0;
-  padding-left: 1.4rem;
+  margin: 1.5rem 0;
+  padding: 0;
+  list-style: none;
 }
 
-.content-list li + li {
-  margin-top: 0.45rem;
+.content-list li {
+  position: relative;
+  padding: 0.8rem 1rem 0.8rem 2.25rem;
+  background: #fbfcf9;
+  border: 1px solid rgb(31 41 51 / 8%);
+  border-left: 3px solid #e3c66e;
+  border-radius: 0.6rem;
+}
+
+.content-list li::before {
+  position: absolute;
+  top: 1.35rem;
+  left: 1rem;
+  width: 0.45rem;
+  height: 0.45rem;
+  background: var(--forest);
+  border-radius: 50%;
+  content: "";
 }
 
 .page-section {
