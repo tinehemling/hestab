@@ -21,12 +21,16 @@ export default function Header() {
         <button
           className="menu-toggle"
           type="button"
-          aria-label={site.toggleMenuLabel}
+          aria-label={menuOpen ? site.closeMenuLabel : site.openMenuLabel}
           aria-expanded={menuOpen}
           aria-controls="primary-navigation"
           onClick={() => setMenuOpen((open) => !open)}
         >
-          {menuOpen ? site.closeMenuLabel : site.openMenuLabel}
+          <span className={menuOpen ? 'menu-icon is-open' : 'menu-icon'} aria-hidden="true">
+            <span />
+            <span />
+            <span />
+          </span>
         </button>
 
         <nav

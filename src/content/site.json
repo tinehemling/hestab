@@ -8,7 +8,6 @@
     "navLabel": "Huvudmeny",
     "openMenuLabel": "Öppna meny",
     "closeMenuLabel": "Stäng meny",
-    "toggleMenuLabel": "Öppna eller stäng huvudmenyn",
     "navItems": [
         {
             "label": "Om lymfmassage",

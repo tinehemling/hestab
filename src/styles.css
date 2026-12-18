@@ -105,15 +105,44 @@ body {
 }
 
 .menu-toggle {
+  display: grid;
+  place-items: center;
+  width: 44px;
   background: var(--forest-light);
   color: #ffffff;
   border: 1px solid rgb(255 255 255 / 28%);
   border-radius: 0.55rem;
-  padding: 0.5rem 0.75rem;
+  padding: 0;
   min-height: 44px;
   font: inherit;
   cursor: pointer;
   transition: background-color 160ms ease;
+}
+
+.menu-icon {
+  display: grid;
+  gap: 5px;
+  width: 20px;
+}
+
+.menu-icon span {
+  display: block;
+  height: 2px;
+  background: currentColor;
+  border-radius: 999px;
+  transition: transform 160ms ease, opacity 160ms ease;
+}
+
+.menu-icon.is-open span:first-child {
+  transform: translateY(7px) rotate(45deg);
+}
+
+.menu-icon.is-open span:nth-child(2) {
+  opacity: 0;
+}
+
+.menu-icon.is-open span:last-child {
+  transform: translateY(-7px) rotate(-45deg);
 }
 
 .menu-toggle:hover {
