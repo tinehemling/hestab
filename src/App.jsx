@@ -1,4 +1,4 @@
-import { Routes, Route } from 'react-router-dom';
+import { Routes, Route, useLocation } from 'react-router-dom';
 import Header from './components/Header.jsx';
 import Footer from './components/Footer.jsx';
 import ContactLinks from './components/ContactLinks.jsx';
@@ -7,8 +7,10 @@ import site from './content/site.json';
 import { notFound, pageRoutes } from './content/pages.js';
 
 export default function App() {
+  const { pathname } = useLocation();
+
   return (
-    <div className="site">
+    <div className={pathname === '/' ? 'site home-page' : 'site'}>
       <a className="skip-link" href="#main">{site.skipLinkText}</a>
       <Header />
       <main id="main">

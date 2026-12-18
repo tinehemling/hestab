@@ -44,8 +44,10 @@ export default function PageLayout({ content, children }) {
 
   return (
     <article className="page" aria-labelledby="page-heading">
-      <PageHero hero={content.hero} />
-      <h1 id="page-heading" className="page-heading">{content.title}</h1>
+      <div className="page-intro">
+        <PageHero hero={content.hero} />
+        <h1 id="page-heading" className="page-heading">{content.title}</h1>
+      </div>
       {content.subtitle && <p className="page-subtitle">{content.subtitle}</p>}
       <ContentBlocks
         blocks={content.blocks}

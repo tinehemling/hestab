@@ -6,11 +6,12 @@
     "logoAlt": "HESTAB logotyp",
     "skipLinkText": "Hoppa till huvudinnehållet",
     "navLabel": "Huvudmeny",
+    "navGroupLabel": "Läs mer om lymfmassage",
     "openMenuLabel": "Öppna meny",
     "closeMenuLabel": "Stäng meny",
-    "navItems": [
+    "navGroupItems": [
         {
-            "label": "Om lymfmassage",
+            "label": "Vad är lymfmassage?",
             "path": "/what"
         },
         {
@@ -24,7 +25,9 @@
         {
             "label": "När bör man avstå?",
             "path": "/when-to-avoid"
-        },
+        }
+    ],
+    "navItems": [
         {
             "label": "Om",
             "path": "/about"

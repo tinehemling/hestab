@@ -102,10 +102,18 @@ describe('Editorial content', () => {
     expect(site.siteUrl.endsWith('/')).toBe(true);
     expectPublicAsset(site.logoUrl, 'site.logoUrl');
     expectText(site.navLabel, 'site.navLabel');
-    site.navItems.forEach((item, index) => {
-      expectText(item.label, `site.navItems[${index}].label`);
-      expectText(item.path, `site.navItems[${index}].path`);
-    });
+    expectText(site.navGroupLabel, 'site.navGroupLabel');
+    expectText(site.openMenuLabel, 'site.openMenuLabel');
+    expectText(site.closeMenuLabel, 'site.closeMenuLabel');
+    for (const [listName, items] of Object.entries({
+      navGroupItems: site.navGroupItems,
+      navItems: site.navItems,
+    })) {
+      items.forEach((item, index) => {
+        expectText(item.label, `site.${listName}[${index}].label`);
+        expectText(item.path, `site.${listName}[${index}].path`);
+      });
+    }
 
     expectText(site.footer.heading, 'site.footer.heading');
     if (site.footer.description) {
