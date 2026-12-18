@@ -8,4 +8,10 @@ describe('Footer', () => {
 
     expect(screen.getByText(`© ${new Date().getFullYear()} HESTAB`)).toBeTruthy();
   });
+
+  it('omits the description when it is empty', () => {
+    const { container } = render(<Footer />);
+
+    expect(container.querySelector('.footer-description')).toBeNull();
+  });
 });

@@ -108,7 +108,9 @@ describe('Editorial content', () => {
     });
 
     expectText(site.footer.heading, 'site.footer.heading');
-    expectText(site.footer.description, 'site.footer.description');
+    if (site.footer.description) {
+      expectText(site.footer.description, 'site.footer.description');
+    }
     expectText(site.footer.contactLinksLabel, 'site.footer.contactLinksLabel');
     expectText(site.footer.copyrightText, 'site.footer.copyrightText');
 

@@ -9,7 +9,9 @@ export default function Footer() {
       <div className="footer-inner">
         <div>
           <h2 id="footer-heading" className="footer-heading">{footer.heading}</h2>
-          <p className="footer-description">{footer.description}</p>
+          {footer.description && (
+            <p className="footer-description">{footer.description}</p>
+          )}
         </div>
         <SocialIcons items={footer.contactLinks} label={footer.contactLinksLabel} />
 

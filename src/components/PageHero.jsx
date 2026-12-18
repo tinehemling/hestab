@@ -11,7 +11,8 @@ export default function PageHero({ hero }) {
         className="page-hero-image"
         src={assetUrl(hero.url)}
         alt={hero.altText}
-        loading="lazy"
+        loading="eager"
+        fetchpriority="high"
         width="1280"
         height="800"
       />
