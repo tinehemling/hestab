@@ -329,6 +329,29 @@ main {
   line-height: 1.5;
 }
 
+.veterinary-notice {
+  max-width: 68ch;
+  margin: 1.5rem 0;
+  padding: 1rem 1.15rem;
+  color: var(--ink);
+  background: #fff8e6;
+  border: 1px solid #e8d8ae;
+  border-left: 4px solid #b27b05;
+  border-radius: 0.6rem;
+}
+
+.veterinary-notice h2 {
+  margin: 0 0 0.35rem;
+  color: var(--forest);
+  font-size: 1.1rem;
+  line-height: 1.35;
+}
+
+.veterinary-notice p {
+  max-width: none;
+  margin: 0;
+}
+
 .paragraph {
   max-width: 68ch;
   margin: 1rem 0;

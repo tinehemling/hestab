@@ -62,6 +62,11 @@ describe('Editorial content', () => {
         expectText(page.hero.caption, `${pageName}.hero.caption`);
       }
 
+      if (page.veterinaryNotice) {
+        expectText(page.veterinaryNotice.heading, `${pageName}.veterinaryNotice.heading`);
+        expectText(page.veterinaryNotice.text, `${pageName}.veterinaryNotice.text`);
+      }
+
       for (const [index, block] of page.blocks.entries()) {
         if (block.type === 'paragraph') {
           expectText(block.text, `${pageName}.blocks[${index}].text`);
@@ -95,6 +100,10 @@ describe('Editorial content', () => {
       }
     });
   }
+
+  it('shows matching veterinary guidance on both decision pages', () => {
+    expect(whenItHelps.veterinaryNotice).toEqual(whenToAvoid.veterinaryNotice);
+  });
 
   it('site metadata, logo, and contact links are complete', () => {
     expectText(site.siteName, 'site.siteName');

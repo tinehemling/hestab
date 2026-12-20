@@ -5,6 +5,10 @@
         "description": "Se situationer där lymfmassage kan övervägas som komplement. Vid sjukdom, smärta eller plötsliga symtom, kontakta veterinär."
     },
     "subtitle": "Exempel på situationer där behandlingen kan vara aktuell.",
+    "veterinaryNotice": {
+        "heading": "Obs",
+        "text": "Vid sjukdom, smärta eller plötsliga symtom: kontakta veterinär. Lymfmassage ersätter inte veterinärvård."
+    },
     "hero": {
         "url": "/images/when-helps.jpg",
         "altText": "En person borstar en häst i stallet",

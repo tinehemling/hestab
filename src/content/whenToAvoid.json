@@ -5,6 +5,10 @@
         "description": "Läs när lymfmassage kan behöva vänta, när du bör rådgöra med veterinär och hur du kontaktar HESTAB med frågor."
     },
     "subtitle": "Vid vissa besvär kan behandlingen behöva vänta.",
+    "veterinaryNotice": {
+        "heading": "Obs",
+        "text": "Vid sjukdom, smärta eller plötsliga symtom: kontakta veterinär. Lymfmassage ersätter inte veterinärvård."
+    },
     "hero": {
         "url": "/images/stable-horse.jpg",
         "altText": "En häst tittar ut genom stallboxens dörr",

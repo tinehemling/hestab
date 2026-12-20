@@ -49,6 +49,12 @@ export default function PageLayout({ content, children }) {
         <h1 id="page-heading" className="page-heading">{content.title}</h1>
       </div>
       {content.subtitle && <p className="page-subtitle">{content.subtitle}</p>}
+      {content.veterinaryNotice && (
+        <section className="veterinary-notice" aria-labelledby="veterinary-notice-heading">
+          <h2 id="veterinary-notice-heading">{content.veterinaryNotice.heading}</h2>
+          <p>{content.veterinaryNotice.text}</p>
+        </section>
+      )}
       <ContentBlocks
         blocks={content.blocks}
         className={content.bodyStyle === 'letter' ? 'letter-content' : undefined}
